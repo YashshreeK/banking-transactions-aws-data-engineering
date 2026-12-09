@@ -317,6 +317,7 @@ banking-transactions-aws-data-engineering/
 │   ├── aws/                       # Glue jobs and S3 checkpoint management
 │   ├── generators/                # Synthetic data generation
 │   ├── gold/                      # Analytical transformations
+│   ├── profiling/                 # Exploratory data profiling
 │   ├── silver/                    # Validation, deduplication and incremental ETL
 │   ├── streaming/                 # Producer and Lambda fraud detection
 │   └── validation/                # Reference data validation utilities
