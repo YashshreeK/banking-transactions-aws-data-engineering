@@ -1,0 +1,46 @@
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# macOS and IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Credentials and sensitive files
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+*.pem
+*.key
+
+# Generated data - retain only reference and sample data
+/data/*
+!/data/reference/
+!/data/sample_events/
+
+# Generated deployment packages
+*.zip
+
+# Spark runtime files
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# Temporary and backup scripts
+/src/silver/transform_bronze_to_silver_backup.py
+/refactor_transform.py
+
+# Temporary files
+*.tmp
+*.bak

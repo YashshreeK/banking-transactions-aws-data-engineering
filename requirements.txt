@@ -1,0 +1,6 @@
+
+# Local development dependencies
+pyspark==3.5.8
+boto3==1.43.72
+
+# AWS Glue libraries are provided by the AWS Glue runtime.
